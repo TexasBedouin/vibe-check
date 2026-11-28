@@ -2,6 +2,10 @@
 
 All notable changes to vibe-check. This project uses semantic versioning, MAJOR.MINOR.PATCH: MAJOR for a big restructure, MINOR for a new technique or section, PATCH for small fixes and wording.
 
+## [2.9.0] - 2026-11-28
+
+- The findings page: a validate-only pass now ends with one HTML page you can read at a glance (the verdict, the evidence ladder, quote cards, the test ticket, the three boards embedded), built from the saved session file. A 'not worth building' ending gets its own version of the page.
+
 ## [2.8.1] - 2026-11-13
 
 - Fixes from a full live test run: clearer opening, a how-often question, plain verdict rules, fill-in test pages, and a clearer path after a failed test.
