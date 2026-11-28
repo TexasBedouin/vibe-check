@@ -25,7 +25,7 @@ Saying is cheap. Doing costs something. Each rung up costs the other person more
 
 **Say it to the user in plain words.** "Right now you're on rung 2: people complain about this, and they're already paying for clumsy fixes. That's a real start, and it's further than most ideas get. Rung 3 is the next one: get ten strangers to raise a hand. Here's the cheapest way to do it."
 
-Name the rung in three places: the findings summary, the plan's Riskiest Assumption section, and the Verdict Card (see [DIAGRAM-SYSTEM.md](DIAGRAM-SYSTEM.md)).
+Name the rung in three places: the findings summary (which carries it onto the findings page), the plan's Riskiest Assumption section, and the Verdict Card (see [DIAGRAM-SYSTEM.md](DIAGRAM-SYSTEM.md)).
 
 ## The assumption list (every belief, not just one)
 

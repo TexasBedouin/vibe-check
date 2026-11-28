@@ -249,7 +249,7 @@ This is the same temp-folder-and-open move described in [HTML-BLUEPRINT.md](HTML
 node <skill folder>/assets/diagrams/bake.js opportunity <tmpdir>/vibe-check-opportunity-<timestamp>/data.json <tmpdir>/vibe-check-opportunity-<timestamp>/opportunity.html
 ```
 
-Add `--inline` for one fully self-contained file, or `--srcdoc` for a ready-to-paste embed (a sized wrapper with the `<iframe srcdoc="...">` inside it) to drop into the PRD. The output always goes to a temp folder: the helper refuses to write into the skill's own `assets/diagrams` folder, so it can never overwrite a renderer. For a hand-composed Crazy 8 file, pass its path as the board and `-` as the data. Then open the result (step 4). No Node? Do it by hand:
+Add `--inline` for one fully self-contained file, or `--srcdoc` for a ready-to-paste embed (a sized wrapper with the `<iframe srcdoc="...">` inside it) to drop into the PRD or the findings page. The output always goes to a temp folder: the helper refuses to write into the skill's own `assets/diagrams` folder, so it can never overwrite a renderer. For a hand-composed Crazy 8 file, pass its path as the board and `-` as the data. Then open the result (step 4). No Node? Do it by hand:
 
 1. **Find the temp folder.** `%TEMP%` on Windows. `$TMPDIR`, falling back to `/tmp`, on macOS and Linux.
 2. **Write two files into the same fresh folder.** Stamp the folder name with a timestamp so each run is clean, for example `<tmpdir>/vibe-check-storymap-<timestamp>/`. Into it write:

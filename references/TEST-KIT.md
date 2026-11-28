@@ -147,7 +147,7 @@ Someone returns: "I ran the test." This is its own entry point. Don't restart th
    - **Fail, and the offer was the problem (link 7):** they wanted it, and the price or the next step was too much. Change the price or shrink the step, and run it again.
    - **Fail, but the test broke before the idea got a fair try (links 1 to 5):** say which link broke, fix that one thing, and run it again. Change one thing at a time, or the rerun won't tell you anything. One rerun per broken link. If the same test has failed twice after fixes, stop blaming the test and treat it as a real fail.
    - **Too early:** name exactly how many more people it takes, and the fastest way to reach them.
-6. **Redraw the Verdict Card** right away, with the result, and save the session file. Replace the old `read` with what happened (the card fits about 260 characters) and change the crumb to "After the test." The verdict becomes `stop` when the idea itself failed, and stays as it was when a rerun is planned. Leave `nextTest` out when there isn't one. If the user then picks a different move, redraw it.
+6. **Redraw the Verdict Card** right away, with the result, and save the session file. Replace the old `read` with what happened (the card fits about 260 characters) and change the crumb to "After the test." The verdict becomes `stop` when the idea itself failed, and stays as it was when a rerun is planned. Leave `nextTest` out when there isn't one. If the user then picks a different move, redraw it. If a findings page was built earlier (`vibe-check-findings.html`, next to the session file), rebuild it too with [FINDINGS-PAGE.md](FINDINGS-PAGE.md), so the page and the card say the same thing.
 
 Celebrate a clean fail as much as a pass. Both are the test working.
 

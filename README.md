@@ -31,8 +31,8 @@ You come in with a vague idea. It helps you dig out the real problem hiding unde
 vibe-check has three on-ramps, so you don't repeat work you've already done:
 
 - **The full journey**: vague idea in, evidence-checked buildable plan out. The default.
-- **Validate only**: "Is this worth building?" gets a straight, evidence-backed answer, a findings summary, and a cheap real-world test to run next. No blueprint for a dead idea.
-- **Plan only**: already validated it? Bring your research (or your findings summary) and jump straight to planning the build.
+- **Validate only**: "Is this worth building?" gets a straight, evidence-backed answer, a findings page you can open in your browser and read at a glance (the verdict, how strong the proof is, the quotes behind it), and a cheap real-world test to run next. If your AI tool can't save files, you get the same findings in chat. No blueprint for a dead idea.
+- **Plan only**: already validated it? Bring your research (or the `vibe-check-session.md` file a validate-only run saved next to your findings page) and jump straight to planning the build.
 
 And one way back in: **"I ran the test."** Come back with your results and it reads them against the pass/fail line you set, then tells you what's next.
 
@@ -139,7 +139,7 @@ Wondering what a session actually looks like? Three examples in [examples/](exam
 
 - **[A full ClearList session](examples/clearlist-session.md)** (+ the [interactive PRD](https://texasbedouin.github.io/vibe-check/examples/clearlist-prd.html) it produces): the complete back-and-forth from a one-line idea to the finished plan, including the wide-net reality-check. The interactive PRD is the final deliverable, tabs, live boards, the whole session in one navigable file. **ClearList is a real, live product that was built with vibe-check** ([clearlist.me](https://clearlist.me)).
 - **[Idea → plan: a plant-care app](examples/plant-watering.md)** (+ [visual blueprint](https://texasbedouin.github.io/vibe-check/examples/plant-blueprint.html)): one sentence in ("an app that reminds me to water my plants"), a full buildable plan out.
-- **[The AuDHD validation report](https://texasbedouin.github.io/vibe-check/examples/audhd-validation-report.html)**: what the discovery and gut-check surface on a harder idea, real research on a real brief, ending in a verdict instead of a blueprint. This is the validate-only ending in the wild.
+- **[The AuDHD validation report](https://texasbedouin.github.io/vibe-check/examples/audhd-validation-report.html)**: what the discovery and gut-check surface on a harder idea, real research on a real brief, ending in a verdict instead of a blueprint. It was made by hand before the findings page existed, so it shows the kind of answer the validate-only path gives, not the exact page you get today (no evidence ladder, no Verdict Card, no test ticket yet).
 
 ## Version
 
